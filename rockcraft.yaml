@@ -36,7 +36,8 @@ parts:
     stage-packages:
       - base-files_base
       - base-files_release-info
-      - base-files_chisel
+      # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+      # - base-files_chisel
       - ca-certificates_data
       - dotnet-runtime-10.0_core
 
